@@ -164,6 +164,6 @@ cleaned_data.csv
 
 ## Author
 
-**Sharmila Rapeti**
+**Banoth Vikas**
 
 GitHub: https://github.com/returnzerovicky
